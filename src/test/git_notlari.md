@@ -115,4 +115,4 @@ git pull: git fetch + git merge işlemini aynı anda yapar; yani değişiklikler
 
 git pull origin master: Master dalındaki değişiklikleri GitHub'dan alıp yerel dosyalarınla birleştirir.
 
-Not: md = mark down: GitHub üzerinde güzel görünen proje açıklamaları ve notlar yazmak için kullanılan dosya formatıdır.****
+Not: md = mark down: GitHub üzerinde güzel görünen proje açıklamaları ve notlar yazmak için kullanılan dosya formatıdır.***
